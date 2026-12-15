@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="./assets/banner.webp" width="100%" alt="Felipe Miguel — Tecnologia" />
-
 # ⚡ FELIPE MIGUEL
 
 ### DESENVOLVEDOR FRONT-END JÚNIOR
