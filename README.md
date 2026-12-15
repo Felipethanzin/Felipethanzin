@@ -6,9 +6,13 @@
 
 ### DESENVOLVEDOR FRONT-END JÚNIOR
 
-`J.A.R.V.I.S. // PROFESSIONAL PROFILE`
+`J.A.R.V.I.S. // DIGITAL PROFESSIONAL PROFILE`
 
-🟢 SYSTEM ONLINE ┃ 🔴 ARC REACTOR ACTIVE
+🔴 ARC REACTOR ONLINE ┃ 🔵 SYSTEM ACTIVE
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=19&pause=1000&color=FF173F&center=true&vCenter=true&width=600&lines=DESENVOLVIMENTO+DE+SOFTWARE;INFRAESTRUTURA+E+TECNOLOGIA;INOVACAO+E+DESENVOLVIMENTO;WELCOME+TO+MY+SYSTEM" alt="Apresentação animada" />
 
 <br>
 
@@ -27,42 +31,41 @@
 
 ## 👤 01 / IDENTIDADE PROFISSIONAL
 
-`ACCESS GRANTED // OPERATOR IDENTIFIED`
+`SYSTEM AUTHENTICATION // ACCESS GRANTED`
 
-Sou **Felipe Miguel**, técnico em Desenvolvimento de Sistemas e estudante de Análise e Desenvolvimento de Sistemas (ADS), com foco em Desenvolvimento Front-End.
+Olá! Sou **Felipe Miguel**, profissional da área de Tecnologia da Informação, com foco em desenvolvimento Front-End, infraestrutura e suporte de TI.
 
-Possuo conhecimentos em desenvolvimento de interfaces web, aplicações responsivas, HTML5, CSS3, JavaScript, Git e GitHub.
+Possuo conhecimentos em desenvolvimento de interfaces web, aplicações responsivas, integração com APIs, bancos de dados e ferramentas de desenvolvimento.
 
-Tenho experiência prática em projetos web, implementação de funcionalidades, resolução de problemas, infraestrutura e suporte de TI.
+Minha experiência envolve projetos web, implementação de funcionalidades, manutenção de computadores, infraestrutura de redes e resolução de problemas tecnológicos.
 
-Sou um profissional proativo, analítico, organizado e comprometido com a qualidade do código, usabilidade e melhoria contínua.
+Busco desenvolver soluções eficientes, com organização, qualidade de código e melhoria contínua.
 
-| 📡 Identificação | Informação |
-|:---|:---|
-| 👨‍💻 Nome | Felipe Miguel |
-| 💼 Área | Tecnologia da Informação |
-| 🎯 Foco | Desenvolvimento Front-End |
-| 🎓 Formação | Técnico em Desenvolvimento de Sistemas |
-| 📚 Graduação | Análise e Desenvolvimento de Sistemas |
-| 🌎 Localização | Rio de Janeiro — Brasil |
+<div align="center">
+
+| 📡 LOCALIZAÇÃO | 💻 ÁREA PROFISSIONAL | 🎯 FOCO |
+|:---:|:---:|:---:|
+| Rio de Janeiro — Brasil | Tecnologia da Informação | Desenvolvimento Front-End |
+
+</div>
 
 ---
 
 ## 🦾 02 / ARSENAL TECNOLÓGICO
 
-`TECHNOLOGY DATABASE // LOADED`
+`TECHNOLOGY MODULES // ONLINE`
 
 <div align="center">
 
-### 💻 Front-End
+### 💻 Desenvolvimento Front-End
 
 <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
 
 **HTML5 • CSS3 • JavaScript**
 
-Interfaces responsivas e integração com APIs.
+Interfaces web, aplicações responsivas e integração com APIs.
 
----
+<br>
 
 ### 🗄️ Back-End e Banco de Dados
 
@@ -70,48 +73,53 @@ Interfaces responsivas e integração com APIs.
 
 **Python • SQL • PostgreSQL • Supabase**
 
-Modelagem de dados e banco de dados.
+Banco de dados e modelagem de informações.
 
----
+<br>
 
-### 🖥️ Infraestrutura e Suporte
+### 🖥️ Infraestrutura e Sistemas
 
-<img src="https://skillicons.dev/icons?i=windows,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=linux,windows&theme=dark" />
 
-**Windows • Linux • Hardware • Software**
+**Linux • Windows • Hardware • Software**
 
 ![Redes](./assets/badge-4.svg)
 ![Hardware](./assets/badge-6.svg)
 
-Redes e manutenção de computadores.
+Redes, infraestrutura e manutenção de computadores.
 
----
+<br>
 
-### ⚙️ Ferramentas de desenvolvimento
+### ⚙️ Ferramentas de Desenvolvimento
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
 
 **Git • GitHub • VS Code**
 
-**Pacote Office • Inteligência Artificial • Engenharia de Prompt**
+<br>
+
+### 🤖 Inteligência Artificial e Produtividade
+
+**Inteligência Artificial • Engenharia de Prompt • Pacote Office**
 
 </div>
 
 ---
 
-## ⚓ 03 / EXPERIÊNCIA PROFISSIONAL
+## ⚓ 03 / HISTÓRICO OPERACIONAL
 
-`OPERATIONAL HISTORY // ACCESS GRANTED`
+`PROFESSIONAL EXPERIENCE // DATABASE LOADED`
 
 ### ⚓ Marinha do Brasil
 
 **Estagiário de Tecnologia da Informação**
 
-📅 Junho de 2026 — Atualmente
+`JUN 2026 — ATUALMENTE`
 
 - Suporte e análise de sistemas de abastecimento: WMS, SINGRA e RFID.
 - Suporte técnico aos usuários, sistemas e equipamentos.
-- Manutenção e configuração de computadores, hardware e software.
+- Manutenção e configuração de computadores.
+- Instalação e configuração de hardware e software.
 - Suporte à infraestrutura de TI e redes de computadores.
 
 ---
@@ -120,7 +128,7 @@ Redes e manutenção de computadores.
 
 **Assistente de Laboratório de Informática**
 
-📅 Abril de 2026 — Junho de 2026
+`ABR 2026 — JUN 2026`
 
 - Montagem e manutenção de computadores.
 - Instalação e configuração de hardware e software.
@@ -132,7 +140,7 @@ Redes e manutenção de computadores.
 
 **Ex-aluno e integrante da equipe de robótica**
 
-📅 Janeiro de 2024 — Dezembro de 2024
+`JAN 2024 — DEZ 2024`
 
 - Participação em torneios e competições de robótica.
 - Desenvolvimento de lógica de programação e automação.
@@ -140,56 +148,17 @@ Redes e manutenção de computadores.
 
 ---
 
-## 🎓 04 / FORMAÇÃO ACADÊMICA
-
-`ACADEMIC DATABASE // LOADED`
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 💻 Técnico em Desenvolvimento de Sistemas
-
-**Estácio**
-
-📅 Janeiro de 2025 — Dezembro de 2025
-
-🟢 Formação concluída
-
-</td>
-<td width="50%" valign="top">
-
-### 🎓 Análise e Desenvolvimento de Sistemas
-
-**Estácio**
-
-📅 Janeiro de 2026 — Junho de 2028
-
-🔵 Graduação em andamento
-
-</td>
-</tr>
-</table>
-
----
-
-## 🏅 05 / CERTIFICAÇÕES
-
-`CERTIFICATION DATABASE // LOADED`
-
-| Certificação | Instituição | Ano |
-|:---|:---|:---:|
-| 🛡️ Segurança em Tecnologia da Informação | Fundação Bradesco | 2025 |
-| 🖥️ Fundamentos de TI — Hardware e Software | Fundação Bradesco | 2025 |
-| 💻 Desenvolvimento Full Stack — HTML, CSS e JS | Fundação Bradesco | 2024 |
-| 🤖 Robótica | Centro Vocacional de Tecnologia e Inovação de Nova Iguaçu | 2023 |
-| ⌨️ Informática Básica | Centro Vocacional de Tecnologia e Inovação de Nova Iguaçu | 2023 |
-
----
-
-## 📂 06 / ARQUIVO DE PROJETOS
+## 📂 04 / ARQUIVO DE PROJETOS
 
 `PROJECT DATABASE // ACCESS GRANTED`
+
+<div align="center">
+
+### 🚀 CENTRAL DE PROJETOS
+
+**Desenvolvimento, infraestrutura e inovação tecnológica.**
+
+</div>
 
 <table>
 <tr>
@@ -197,22 +166,26 @@ Redes e manutenção de computadores.
 
 ### 🛰️ DEPFMRJ NOC
 
-`PROJECT ID: ARC-001`
+`ARC-001 // INFRASTRUCTURE`
 
-Projeto relacionado ao monitoramento e à infraestrutura de tecnologia da informação.
+Projeto relacionado ao monitoramento e à infraestrutura de Tecnologia da Informação.
+
+**Categoria**
+
+`Infraestrutura` `Monitoramento` `Redes`
 
 </td>
 <td width="50%" valign="top">
 
 ### 🗂️ SISMAR
 
-`PROJECT ID: ARC-002`
+`ARC-002 // WEB SYSTEM`
 
-Catálogo de sistemas e ferramentas.
+Catálogo de sistemas e ferramentas, voltado à organização e centralização de recursos.
 
-**Tecnologias:**
+**Tecnologias**
 
-`HTML` `CSS` `JavaScript`
+`HTML5` `CSS3` `JavaScript`
 
 </td>
 </tr>
@@ -221,26 +194,26 @@ Catálogo de sistemas e ferramentas.
 
 ### 🤖 UltraNetX
 
-`PROJECT ID: ARC-003`
+`ARC-003 // INTELLIGENCE`
 
 Projeto relacionado à inteligência artificial, tecnologia e produtividade.
 
-**Tecnologias:**
+**Tecnologias**
 
-`IA` `Web` `API` `JavaScript`
+`IA` `API` `Web` `JavaScript`
 
 </td>
 <td width="50%" valign="top">
 
 ### ⚡ FelipeMiguel.dev
 
-`PROJECT ID: ARC-004`
+`ARC-004 // PORTFOLIO`
 
-Portfólio profissional e central de apresentação de projetos.
+Portfólio profissional com identidade visual futurista e central de apresentação de projetos e competências.
 
-**Tecnologias:**
+**Tecnologias**
 
-`HTML` `CSS` `JavaScript`
+`HTML5` `CSS3` `JavaScript`
 
 [🌐 Acessar portfólio](https://felipemigueldev.vercel.app)
 
@@ -250,85 +223,169 @@ Portfólio profissional e central de apresentação de projetos.
 
 <div align="center">
 
-[![Projetos](https://img.shields.io/badge/EXPLORAR_REPOSITÓRIOS-B90024?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Felipethanzin?tab=repositories)
+<br>
+
+[![Repositórios](https://img.shields.io/badge/EXPLORAR_REPOSITÓRIOS-B90024?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Felipethanzin?tab=repositories)
 
 </div>
 
 ---
 
-## ⚙️ 07 / COMPETÊNCIAS PROFISSIONAIS
+## ⚙️ 05 / CAPACIDADES DO SISTEMA
 
-`CAPABILITY MODULES // ONLINE`
+`CAPABILITY MODULES // AVAILABLE`
 
-| Módulo | Competências |
+| Módulo | Área de conhecimento |
 |:---|:---|
-| 💻 Desenvolvimento Front-End | HTML5, CSS3 e JavaScript |
-| 🖥️ Desenvolvimento Back-End | Python |
-| 🗄️ Banco de dados | SQL, PostgreSQL e Supabase |
-| 🔗 Integrações | APIs |
-| 📱 Desenvolvimento Web | Interfaces responsivas |
-| 🌐 Infraestrutura | Redes de computadores |
-| 🐧 Sistemas operacionais | Windows e Linux |
-| 🔧 Suporte técnico | Hardware, software e manutenção |
-| 📦 Versionamento | Git e GitHub |
-| 🤖 Inteligência Artificial | Engenharia de Prompt |
-| 📝 Produtividade | Pacote Office |
+| 💻 **Development** | HTML5, CSS3, JavaScript e Python |
+| 📱 **Web Applications** | Interfaces web e aplicações responsivas |
+| 🗄️ **Database** | SQL, PostgreSQL e Supabase |
+| 🔗 **Integration** | Integração com APIs |
+| 🌐 **Network** | Redes e infraestrutura de TI |
+| 🖥️ **Operating Systems** | Windows e Linux |
+| 🔧 **Technical Support** | Hardware, software e manutenção |
+| ⚙️ **Automation** | Lógica de programação e automação |
+| 🤖 **Intelligence** | Inteligência Artificial e Engenharia de Prompt |
+| 📦 **Version Control** | Git e GitHub |
+| 📝 **Productivity** | Pacote Office |
+| 🛡️ **Information Security** | Fundamentos de segurança da informação |
 
 ---
 
-## 🎯 08 / DIFERENCIAIS PROFISSIONAIS
+## 🎯 06 / DIRETRIZES PROFISSIONAIS
 
-`PROFESSIONAL ATTRIBUTES // LOADED`
+`OPERATOR ATTRIBUTES // LOADED`
 
-- ⚡ Proatividade e iniciativa.
-- 📚 Facilidade de aprendizado e adaptação.
-- 🧩 Resolução de problemas.
-- 🤝 Trabalho em equipe e boa comunicação.
-- 🛡️ Autonomia e responsabilidade.
-- 💡 Criatividade e inovação tecnológica.
-- 💻 Comprometimento com a qualidade do código.
-- 📈 Melhoria contínua.
+<table>
+<tr>
+<td width="50%" valign="top">
 
----
+### ⚡ Desenvolvimento profissional
 
-## 📊 09 / TELEMETRIA GITHUB
+- Proatividade e iniciativa.
+- Facilidade de aprendizado.
+- Adaptação a novos desafios.
+- Resolução de problemas.
+- Melhoria contínua.
 
-`GITHUB TELEMETRY // DATA DISPLAY`
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ Comprometimento
+
+- Trabalho em equipe.
+- Boa comunicação.
+- Autonomia e responsabilidade.
+- Criatividade e inovação.
+- Qualidade de código.
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-### 📡 Estatísticas de desenvolvimento
-
-<img src="./assets/stats.svg" width="100%" alt="Estatísticas e linguagens do GitHub" />
-
-<br>
-
-### 📈 Atividades e contribuições
-
-<img src="./assets/activity.svg" width="100%" alt="Atividades e contribuições no GitHub" />
-
-<br>
-
-[![GitHub](https://img.shields.io/badge/ACESSAR_TELEMETRIA-B90024?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Felipethanzin)
+**CONHECIMENTO + DISCIPLINA + TECNOLOGIA**
 
 </div>
 
 ---
 
-## 🌐 10 / ESTABELECER CONEXÃO
+## 📡 07 / CENTRAL DE DESENVOLVIMENTO
 
-`COMMUNICATION CHANNEL // OPEN`
+`J.A.R.V.I.S. // DEVELOPMENT CONTROL CENTER`
 
 <div align="center">
 
-### 🚀 Vamos conversar?
+### ⚡ AMBIENTE OPERACIONAL
 
-Aberto a novas oportunidades profissionais, projetos, conhecimentos e conexões na área de tecnologia.
+🔴 ARC CORE ACTIVE ┃ 🔵 DEVELOPMENT MODE
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📂 Repositórios
+
+Central de projetos, códigos-fonte e soluções desenvolvidas.
+
+[Explorar repositórios ↗](https://github.com/Felipethanzin?tab=repositories)
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 Atividades e contribuições
+
+Histórico de desenvolvimento e contribuições públicas no GitHub.
+
+[Visualizar atividades ↗](https://github.com/Felipethanzin?tab=overview)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌐 Portfólio profissional
+
+Experiências, competências e projetos de tecnologia.
+
+[Visualizar portfólio ↗](https://felipemigueldev.vercel.app)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎬 Conteúdo tecnológico
+
+Canal EntreTags no YouTube.
+
+[Acessar canal ↗](https://www.youtube.com/@EntreTags)
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+### 🛡️ PROTOCOLO DE DESENVOLVIMENTO
+
+| MÓDULO | DIRECIONAMENTO |
+|:---|:---:|
+| 💻 Desenvolvimento Web | 🟢 ÁREA DE ATUAÇÃO |
+| 🌐 Infraestrutura de TI | 🟢 ÁREA DE ATUAÇÃO |
+| 🔧 Suporte Técnico | 🟢 ÁREA DE ATUAÇÃO |
+| 🗄️ Banco de Dados | 🔵 CONHECIMENTO |
+| 📦 Versionamento de Código | 🔵 CONHECIMENTO |
+| 📚 Aprendizado Contínuo | ⚡ EM EVOLUÇÃO |
+
+<br>
+
+[![GitHub](./assets/badge-1.svg)](https://github.com/Felipethanzin)
+[![Portfólio](./assets/badge-0.svg)](https://felipemigueldev.vercel.app)
+
+`END OF TELEMETRY // SYSTEM ACTIVE`
+
+</div>
+
+---
+
+## 🌐 08 / ESTABELECER CONEXÃO
+
+`COMMUNICATION PROTOCOL // CHANNEL OPEN`
+
+<div align="center">
+
+### 🚀 Vamos construir o futuro?
+
+Estou aberto a novas oportunidades profissionais, projetos, colaborações e conexões na área de tecnologia.
 
 <br>
 
 [![Portfólio](./assets/badge-7.svg)](https://felipemigueldev.vercel.app)
 [![LinkedIn](./assets/badge-8.svg)](https://www.linkedin.com/in/felipemigueldev/)
+
+<br>
 
 [![GitHub](https://img.shields.io/badge/GITHUB-090909?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Felipethanzin)
 [![YouTube](https://img.shields.io/badge/YOUTUBE-B90024?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@EntreTags)
@@ -342,15 +399,21 @@ Aberto a novas oportunidades profissionais, projetos, conhecimentos e conexões 
 
 # ⚡ FM / TECHNOLOGY
 
-**CODE • CREATE • EVOLVE**
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=18&pause=1000&color=FF173F&center=true&vCenter=true&width=450&lines=SYSTEM+INITIALIZED;ARC+REACTOR+ONLINE;DEVELOPER+MODE+ACTIVE;TECHNOLOGY+IN+CONSTANT+EVOLUTION" alt="Animação de inicialização do sistema" />
+### ENGINEERING THE FUTURE
 
 <br>
 
-`J.A.R.V.I.S. // ALL SYSTEMS OPERATIONAL`
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=17&pause=1000&color=D4AF37&center=true&vCenter=true&width=500&lines=SYSTEM+INITIALIZED;ARC+REACTOR+ONLINE;ALL+SYSTEMS+OPERATIONAL;THE+FUTURE+IS+BUILT+WITH+CODE" alt="Status do sistema" />
 
-🔴 DEVELOPMENT ┃ 🟡 INNOVATION ┃ 🔵 TECHNOLOGY
+<br>
+
+`J.A.R.V.I.S. // END OF TRANSMISSION`
+
+<br>
+
+🔴 **DEVELOPMENT** ┃ 🟡 **INNOVATION** ┃ 🔵 **TECHNOLOGY**
+
+<br>
 
 **FELIPE MIGUEL**
 
@@ -358,10 +421,16 @@ Aberto a novas oportunidades profissionais, projetos, conhecimentos e conexões 
 
 <br>
 
-<sub>Identidade visual inspirada no Homem de Ferro. Sem vínculo oficial com a Marvel ou Disney.</sub>
+> O futuro é construído através do conhecimento, da dedicação e da tecnologia.
+
+<br>
+
+<sub>Identidade visual inspirada no Homem de Ferro. Projeto independente, sem vínculo oficial com a Marvel ou Disney.</sub>
+
+<br>
 
 <sub>© 2026 Felipe Miguel.</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,50:B90024,100:D4AF37&height=130&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,30:800020,65:FF173F,100:D4AF37&height=130&section=footer" width="100%" />
 
 </div>
