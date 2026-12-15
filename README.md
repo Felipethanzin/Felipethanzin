@@ -105,59 +105,6 @@ Redes, infraestrutura e manutenção de computadores.
 
 ---
 
-## ⚓ 03 / HISTÓRICO OPERACIONAL
-
-`PROFESSIONAL EXPERIENCE // DATABASE LOADED`
-
-### ⚓ Marinha do Brasil
-
-**Estagiário de Tecnologia da Informação**
-
-`JUN 2026 — ATUALMENTE`
-
-- Suporte e análise de sistemas de abastecimento: WMS, SINGRA e RFID.
-- Suporte técnico aos usuários, sistemas e equipamentos.
-- Manutenção e configuração de computadores.
-- Instalação e configuração de hardware e software.
-- Suporte à infraestrutura de TI e redes de computadores.
-
----
-
-### 🖥️ Varejão Informática
-
-**Assistente de Laboratório de Informática**
-
-`ABR 2026 — JUN 2026`
-
-- Montagem e manutenção de computadores.
-- Instalação e configuração de hardware e software.
-- Organização e controle de peças e equipamentos.
-
----
-
-### 🤖 Spartan Team
-
-**Ex-aluno e integrante da equipe de robótica**
-
-`JAN 2024 — DEZ 2024`
-
-- Participação em torneios e competições de robótica.
-- Desenvolvimento de lógica de programação e automação.
-- Apoio na construção, configuração e testes de robôs.
-
----
-
-## 📂 04 / ARQUIVO DE PROJETOS
-
-`PROJECT DATABASE // ACCESS GRANTED`
-
-<div align="center">
-
-### 🚀 CENTRAL DE PROJETOS
-
-**Desenvolvimento, infraestrutura e inovação tecnológica.**
-
-</div>
 
 <table>
 <tr>
