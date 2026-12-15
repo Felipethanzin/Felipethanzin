@@ -1,5 +1,6 @@
 <div align="center">
 
+
 # ⚡ FELIPE MIGUEL
 
 ### DESENVOLVEDOR FRONT-END JÚNIOR
@@ -8,6 +9,11 @@
 
 🔴 ARC REACTOR ONLINE ┃ 🔵 SYSTEM ACTIVE
 
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=19&pause=1000&color=FF173F&center=true&vCenter=true&width=600&lines=DESENVOLVIMENTO+DE+SOFTWARE;INFRAESTRUTURA+E+TECNOLOGIA;INOVACAO+E+DESENVOLVIMENTO;WELCOME+TO+MY+SYSTEM" alt="Apresentação animada" />
+
+<br>
 
 [![Portfólio](./assets/badge-0.svg)](https://felipemigueldev.vercel.app)
 [![GitHub](./assets/badge-1.svg)](https://github.com/Felipethanzin)
